@@ -5,11 +5,6 @@ function cheakWheather() {
     .then((res) => res.json())
     .then((body) => {
       console.log(body);
-      document.getElementById("result").innerHTML = `
-      <h1>Weather : ${body.weather[0].main}</h1>
-        <h1>Country : ${body.sys.country}</h1>
-        <h1>City : ${body.name}</h1>
-        <h1>Visibility : ${body.visibility / 1000}km</h1>
-        `;
+      document.getElementById("result").innerText = body.weather[0].main;
     });
 }
